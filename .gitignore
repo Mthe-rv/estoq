@@ -1,0 +1,43 @@
+# Dependências e caches
+.git/
+.git-store/
+node_modules/
+__pycache__/
+*.pyc
+
+# Perfis temporários de navegador usados em testes locais
+.chrome-test-profile/
+.chrome-test-profile2/
+
+# Ambiente local e segredos
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Backups locais do banco com dados sensiveis
+backups/
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Builds locais
+dist/
+build/
+
+# Estado local da CLI do Supabase
+supabase/.temp/
+
+.vercel
+.env*
+
+# Caches e ferramentas locais
+.pnpm-store/
+.agents/
+app/node_modules/

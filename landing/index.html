@@ -1,0 +1,474 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ESTOQ | Controle estoque, vendas e caixa</title>
+    <meta
+      name="description"
+      content="Controle estoque, vendas, caixa, clientes e relatórios em um sistema simples para pequenos comércios. Comece com 15 dias grátis."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="icon" type="image/png" href="./assets/img/estoq-icon-ai-192.png" />
+    <link rel="stylesheet" href="./styles.css?v=20260607-premium" />
+    <script src="./config.js?v=estoq-runtime-config"></script>
+    <script defer src="/_vercel/insights/script.js"></script>
+    <script defer src="/_vercel/speed-insights/script.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="ESTOQ">
+        <img src="./assets/img/estoq-icon-ai-192.png" alt="" />
+        <span>ESTOQ</span>
+      </a>
+
+      <button class="menu-button" type="button" aria-label="Abrir menu" data-menu-toggle>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" data-site-nav>
+        <a href="#dor">Dores</a>
+        <a href="#recursos">Recursos</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#planos">Planos</a>
+        <a href="#faq">FAQ</a>
+        <a class="nav-login" href="#app-login" data-app-route="login">Entrar</a>
+        <a class="nav-cta" href="#planos">Começar teste grátis</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section-dark">
+        <div class="hero-grid">
+          <div class="hero-copy reveal">
+            <span class="eyebrow">Gestão simples para comércio de verdade</span>
+            <h1>Pare de perder dinheiro por falta de controle.</h1>
+            <p>
+              Controle estoque, vendas, caixa, clientes e relatórios em um sistema simples para
+              mercados, mercearias, adegas, agropecuárias e lojas de bairro.
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="#planos">Começar teste grátis</a>
+              <a class="button secondary" href="#demo">Ver demonstração</a>
+            </div>
+            <div class="hero-note">
+              <strong>Teste com segurança:</strong> 15 dias grátis. Cancele antes do fim do teste e não pague nada.
+            </div>
+            <div class="hero-checks" aria-label="Benefícios do ESTOQ">
+              <span>15 dias grátis</span>
+              <span>Sem instalação</span>
+              <span>Funciona no celular</span>
+              <span>Sem fidelidade</span>
+              <span>Suporte brasileiro</span>
+            </div>
+          </div>
+
+          <div class="hero-product reveal" aria-label="Prévia real do sistema ESTOQ">
+            <div class="product-window">
+              <div class="window-top">
+                <span></span>
+                <span></span>
+                <span></span>
+                <strong>Prévia real do ESTOQ</strong>
+              </div>
+              <div class="hero-screen-wrap">
+                <img
+                  src="./assets/screens/dashboard.png"
+                  alt="Dashboard real do ESTOQ com resumo de vendas, saldo do dia, estoque baixo e ações rápidas."
+                />
+              </div>
+              <div class="hero-screen-caption">
+                <strong>Sistema pronto para a rotina da loja</strong>
+                <span>Venda, confira o caixa e acompanhe o estoque em poucos cliques.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="proof-strip">
+        <div class="proof-item reveal">
+          <strong>15 dias grátis</strong>
+          <span>cancele antes e não pague nada</span>
+        </div>
+        <div class="proof-item reveal">
+          <strong>Celular e computador</strong>
+          <span>acesso em qualquer lugar</span>
+        </div>
+        <div class="proof-item reveal">
+          <strong>Pagamento seguro</strong>
+          <span>assinatura processada pela Wiven</span>
+        </div>
+        <div class="proof-item reveal">
+          <strong>Dados por empresa</strong>
+          <span>cada negócio acessa seus próprios dados</span>
+        </div>
+      </section>
+
+      <section class="section demo-section" id="demo">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Demonstração</span>
+          <h2>Veja o ESTOQ funcionando antes de começar.</h2>
+          <p>
+            Uma prévia clara do fluxo do sistema: dashboard, venda rápida, estoque, caixa e relatórios
+            em uma interface simples de usar.
+          </p>
+        </div>
+        <div class="demo-card demo-flow reveal">
+          <div class="demo-flow-copy">
+            <span class="eyebrow">Tour interativo</span>
+            <strong>Da venda ao relatório, tudo conectado.</strong>
+            <p>
+              Sem vídeo pesado: uma prévia visual mostra como o ESTOQ atualiza estoque, caixa e
+              relatórios enquanto a loja vende.
+            </p>
+            <a class="button primary" href="#planos">Começar teste grátis</a>
+          </div>
+          <div class="demo-flow-stage" aria-label="Animação do fluxo do ESTOQ">
+            <div class="flow-line" aria-hidden="true"></div>
+            <article class="flow-card flow-card-1">
+              <span>1</span>
+              <strong>Venda registrada</strong>
+              <p>Produto lido pelo código e carrinho fechado.</p>
+            </article>
+            <article class="flow-card flow-card-2">
+              <span>2</span>
+              <strong>Estoque atualizado</strong>
+              <p>Quantidade baixa automaticamente no sistema.</p>
+            </article>
+            <article class="flow-card flow-card-3">
+              <span>3</span>
+              <strong>Caixa conferido</strong>
+              <p>Entrada aparece no saldo do dia.</p>
+            </article>
+            <article class="flow-card flow-card-4">
+              <span>4</span>
+              <strong>Relatório pronto</strong>
+              <p>Vendas, lucro e produtos críticos em tempo real.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section pain-section" id="dor">
+        <div class="split-heading reveal">
+          <div>
+            <span class="eyebrow">Problemas reais</span>
+            <h2>O dinheiro some quando o controle fica espalhado.</h2>
+          </div>
+          <p>
+            O ESTOQ foi pensado para tirar o pequeno comércio do caderno, da planilha confusa e do
+            controle no improviso.
+          </p>
+        </div>
+        <div class="pain-grid">
+          <article class="pain-card reveal">Estoque acabando sem aviso</article>
+          <article class="pain-card reveal">Caixa sem conferência</article>
+          <article class="pain-card reveal">Compras feitas no achismo</article>
+          <article class="pain-card reveal">Produtos parados ou vencendo</article>
+          <article class="pain-card reveal">Vendas anotadas em papel</article>
+          <article class="pain-card reveal">Falta de relatórios para decidir</article>
+        </div>
+        <div class="inline-cta reveal">
+          <div>
+            <strong>Troque o improviso por controle de verdade.</strong>
+            <span>Teste o ESTOQ por 15 dias. Se cancelar antes do fim do teste, não há cobrança.</span>
+          </div>
+          <a class="button primary" href="#planos">Ver planos</a>
+        </div>
+      </section>
+
+      <section class="section before-after">
+        <div class="compare-card before reveal">
+          <span class="eyebrow">Antes</span>
+          <h3>Rotina travada</h3>
+          <ul>
+            <li>Estoque desorganizado</li>
+            <li>Vendas em papel</li>
+            <li>Caixa sem controle</li>
+            <li>Compras erradas</li>
+          </ul>
+        </div>
+        <div class="compare-card after reveal">
+          <span class="eyebrow">Depois com ESTOQ</span>
+          <h3>Gestão no lugar</h3>
+          <ul>
+            <li>Estoque atualizado</li>
+            <li>Caixa organizado</li>
+            <li>Relatórios rápidos</li>
+            <li>Controle por usuário</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section gallery-section">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Galeria do sistema</span>
+          <h2>Veja o ESTOQ por dentro.</h2>
+          <p>Escolha uma área do sistema e veja como a rotina fica mais simples, organizada e visual.</p>
+        </div>
+        <div class="screen-carousel reveal" data-screen-carousel>
+          <div class="screen-tabs" role="tablist" aria-label="Telas do ESTOQ">
+            <button class="active" type="button" role="tab" aria-selected="true" data-screen-tab="0">Dashboard</button>
+            <button type="button" role="tab" aria-selected="false" data-screen-tab="1">Produtos</button>
+            <button type="button" role="tab" aria-selected="false" data-screen-tab="2">Vendas</button>
+            <button type="button" role="tab" aria-selected="false" data-screen-tab="3">Estoque</button>
+            <button type="button" role="tab" aria-selected="false" data-screen-tab="4">Caixa</button>
+            <button type="button" role="tab" aria-selected="false" data-screen-tab="5">Clientes</button>
+            <button type="button" role="tab" aria-selected="false" data-screen-tab="6">Relatórios</button>
+          </div>
+
+          <article class="screen-stage">
+            <div class="screen-stage-copy">
+              <span data-screen-kicker>Visão geral</span>
+              <h3 data-screen-title>Dashboard</h3>
+              <p data-screen-description>Resumo do dia, caixa, estoque baixo e ações rápidas para decidir melhor.</p>
+            </div>
+            <div class="screen-stage-frame">
+              <img
+                src="./assets/screens/dashboard.png"
+                alt="Tela de início do ESTOQ com resumo de vendas, estoque baixo, caixa e ações rápidas."
+                data-screen-image
+                loading="lazy"
+              />
+            </div>
+          </article>
+
+          <div class="screen-controls" aria-label="Controles da galeria">
+            <button type="button" data-screen-prev>Anterior</button>
+            <span><strong data-screen-current>1</strong> de 7</span>
+            <button type="button" data-screen-next>Próxima</button>
+          </div>
+        </div>
+        <div class="section-cta reveal">
+          <p>Gostou do que viu? Comece pelo plano ideal e teste sem compromisso por 15 dias.</p>
+          <a class="button primary" href="#planos">Começar teste grátis</a>
+        </div>
+      </section>
+
+      <section class="section resources-section" id="recursos">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Recursos</span>
+          <h2>Tudo que sua loja precisa para vender com controle.</h2>
+          <p>Ferramentas essenciais, sem complicar a rotina de quem está no balcão.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card reveal"><strong>Controle de estoque</strong><span>Entrada, saída, mínimos e histórico.</span></article>
+          <article class="feature-card reveal"><strong>Vendas rápidas</strong><span>Venda no balcão com poucos cliques.</span></article>
+          <article class="feature-card reveal"><strong>Caixa</strong><span>Abertura, fechamento e conferência.</span></article>
+          <article class="feature-card reveal"><strong>Clientes</strong><span>Cadastro e acompanhamento de compras.</span></article>
+          <article class="feature-card reveal"><strong>Fiado</strong><span>Controle de débitos e recebimentos.</span></article>
+          <article class="feature-card reveal"><strong>Fornecedores</strong><span>Organização de compras e contatos.</span></article>
+          <article class="feature-card reveal"><strong>Leitor de código</strong><span>Use scanner ou câmera do celular para agilizar vendas e cadastro de produtos.</span></article>
+          <article class="feature-card reveal"><strong>Relatórios</strong><span>Veja vendas, estoque e desempenho.</span></article>
+          <article class="feature-card reveal"><strong>Permissões</strong><span>Dono, gerente, caixa e vendedor.</span></article>
+          <article class="feature-card reveal"><strong>Migração assistida</strong><span>Já usa outro sistema? Importe seus produtos e clientes por planilha ou fale com nosso suporte para ajudarmos na migração.</span></article>
+        </div>
+      </section>
+
+      <section class="section how-section" id="como-funciona">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Como funciona</span>
+          <h2>Comece sem instalação e sem bagunça.</h2>
+        </div>
+        <div class="steps">
+          <article class="step-card reveal"><span>1</span><strong>Escolha seu plano</strong><p>Selecione a opção ideal para o tamanho da sua loja.</p></article>
+          <article class="step-card reveal"><span>2</span><strong>Crie sua conta</strong><p>Cadastre a empresa principal e entre no painel.</p></article>
+          <article class="step-card reveal"><span>3</span><strong>Cadastre produtos</strong><p>Monte seu estoque e organize preços, códigos e quantidades.</p></article>
+          <article class="step-card reveal"><span>4</span><strong>Venda e acompanhe</strong><p>Registre vendas, controle caixa e veja relatórios.</p></article>
+        </div>
+      </section>
+
+      <section class="section audience-section">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Para quem é</span>
+          <h2>Feito para o comércio que precisa de controle simples.</h2>
+        </div>
+        <div class="audience-grid">
+          <span>Mercados</span>
+          <span>Mercearias</span>
+          <span>Agropecuárias</span>
+          <span>Distribuidoras</span>
+          <span>Adegas</span>
+          <span>Lojas de bairro</span>
+        </div>
+      </section>
+
+      <section class="section security-section">
+        <div class="security-panel reveal">
+          <span class="eyebrow">Segurança e operação</span>
+          <h2>Separação por empresa, permissões por cargo e assinatura segura.</h2>
+          <p>
+            O ESTOQ foi estruturado para reduzir risco operacional: cada empresa acessa seus próprios
+            dados, funcionários têm permissões controladas e os pagamentos passam pela Wiven.
+          </p>
+          <div class="security-grid">
+            <span>Dados separados por empresa</span>
+            <span>Permissões por cargo</span>
+            <span>Login de funcionário sem e-mail pessoal</span>
+            <span>Assinaturas via Wiven</span>
+            <span>Cancelamento simples</span>
+            <span>Suporte: estoqq.app@gmail.com</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section testimonials-section">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Prova social</span>
+          <h2>Preparado para mostrar a confiança dos seus clientes.</h2>
+        </div>
+        <div class="testimonial-grid">
+          <article class="testimonial-card reveal">
+            <span class="stars">★★★★★</span>
+            <p>"Hoje consigo controlar tudo pelo celular."</p>
+            <strong>Mercado de bairro</strong>
+          </article>
+          <article class="testimonial-card reveal">
+            <span class="stars">★★★★★</span>
+            <p>"Reduzi perdas e organizei meu estoque."</p>
+            <strong>Mercearia local</strong>
+          </article>
+          <article class="testimonial-card reveal">
+            <span class="stars">★★★★★</span>
+            <p>"O caixa ficou mais claro para a equipe."</p>
+            <strong>Loja de conveniência</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="section plans-section" id="planos">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Planos</span>
+          <h2>Escolha o plano e comece com 15 dias grátis.</h2>
+          <p>
+            Você pode cancelar antes do fim do teste sem cobrança. Depois, a assinatura segue com o
+            plano escolhido.
+          </p>
+        </div>
+        <div class="plan-trust-row reveal">
+          <span>15 dias grátis com assinatura segura</span>
+          <span>Cancele antes do fim do teste e não pague nada</span>
+          <span>Sem fidelidade e com cancelamento a qualquer momento</span>
+        </div>
+        <div class="pricing-grid">
+          <article class="pricing-card reveal">
+            <span class="plan-kicker">Para começar</span>
+            <h3>Essencial</h3>
+            <p>Controle básico para organizar a rotina da loja.</p>
+            <div class="price"><strong>R$ 99,90</strong><span>/mês</span></div>
+            <ul>
+              <li>Até 150 produtos</li>
+              <li>Até 2 usuários</li>
+              <li>1 empresa</li>
+              <li>Controle de estoque</li>
+              <li>Vendas e caixa</li>
+              <li>Leitor de código para vendas e cadastro</li>
+            </ul>
+            <div class="trial-box"><strong>15 dias grátis</strong><span>Depois, R$ 99,90/mês. Cancele antes do fim do teste sem cobrança.</span></div>
+            <div class="secure-note">Pagamento seguro via Wiven</div>
+            <a class="button plan-button" href="#app-register-starter" data-app-route="register?plan=starter">Começar 15 dias grátis</a>
+          </article>
+
+          <article class="pricing-card highlighted reveal">
+            <div class="badge">Mais escolhido</div>
+            <span class="plan-kicker">Melhor custo-benefício</span>
+            <h3>Profissional</h3>
+            <p>Para lojas que vendem mais e precisam de visão gerencial.</p>
+            <div class="price"><strong>R$ 129,90</strong><span>/mês</span></div>
+            <ul>
+              <li>Tudo do Essencial</li>
+              <li>Até 300 produtos</li>
+              <li>Até 5 usuários</li>
+              <li>Fiado e contas a receber</li>
+              <li>Fornecedores</li>
+              <li>Relatórios gerenciais</li>
+            </ul>
+            <div class="trial-box"><strong>15 dias grátis</strong><span>Depois, R$ 129,90/mês. Cancele antes do fim do teste sem cobrança.</span></div>
+            <div class="secure-note">Pagamento seguro via Wiven</div>
+            <a class="button primary plan-button" href="#app-register-professional" data-app-route="register?plan=professional">Começar 15 dias grátis</a>
+          </article>
+
+          <article class="pricing-card reveal">
+            <span class="plan-kicker">Controle completo</span>
+            <h3>Premium</h3>
+            <p>Para empresas que querem crescer sem limite operacional.</p>
+            <div class="price"><strong>R$ 159,90</strong><span>/mês</span></div>
+            <ul>
+              <li>Tudo do Profissional</li>
+              <li>Produtos ilimitados</li>
+              <li>Usuários ilimitados</li>
+              <li>Múltiplas empresas</li>
+              <li>Auditoria</li>
+              <li>Suporte prioritário</li>
+            </ul>
+            <div class="trial-box"><strong>15 dias grátis</strong><span>Depois, R$ 159,90/mês. Cancele antes do fim do teste sem cobrança.</span></div>
+            <div class="secure-note">Pagamento seguro via Wiven</div>
+            <a class="button plan-button" href="#app-register-premium" data-app-route="register?plan=premium">Começar 15 dias grátis</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section faq-section" id="faq">
+        <div class="section-heading reveal">
+          <span class="eyebrow">FAQ</span>
+          <h2>Dúvidas comuns antes de começar.</h2>
+        </div>
+        <div class="faq-list">
+          <details class="reveal">
+            <summary>Posso cancelar quando quiser?</summary>
+            <p>Sim. Você pode cancelar a qualquer momento. Se cancelar antes do fim dos 15 dias grátis, não haverá cobrança.</p>
+          </details>
+          <details class="reveal">
+            <summary>Preciso instalar algo?</summary>
+            <p>Não. O ESTOQ funciona pelo navegador, no computador, tablet ou celular.</p>
+          </details>
+          <details class="reveal">
+            <summary>Funciona no celular?</summary>
+            <p>Sim. A interface foi pensada para funcionar também no celular, inclusive no uso em balcão.</p>
+          </details>
+          <details class="reveal">
+            <summary>Posso cadastrar funcionários?</summary>
+            <p>Sim. O proprietário pode cadastrar funcionários com login interno e permissões por cargo.</p>
+          </details>
+          <details class="reveal">
+            <summary>O teste grátis tem todos os recursos?</summary>
+            <p>Durante o teste, você consegue validar o sistema e escolher o plano ideal antes da primeira cobrança.</p>
+          </details>
+          <details class="reveal">
+            <summary>O ESTOQ emite nota fiscal?</summary>
+            <p>Esse recurso está planejado para uma próxima etapa. Hoje o foco é estoque, vendas, caixa e relatórios.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="final-cta section-dark">
+        <div class="final-card reveal">
+          <span class="eyebrow">Comece hoje</span>
+          <h2>Sua empresa pode vender mais e perder menos.</h2>
+          <p>Comece com 15 dias grátis, sem instalação e sem fidelidade.</p>
+          <a class="button primary" href="#planos">Começar teste grátis</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>ESTOQ</strong>
+        <span>Gestão simples para vender melhor.</span>
+      </div>
+      <nav>
+        <a href="./terms.html">Termos</a>
+        <a href="./privacidade.html">Privacidade</a>
+        <a href="./reembolso.html">Cancelamento</a>
+        <a href="./contato.html">Contato</a>
+        <a href="#app-login" data-app-route="login">Entrar</a>
+      </nav>
+    </footer>
+
+    <script src="./script.js?v=20260607-premium"></script>
+  </body>
+</html>

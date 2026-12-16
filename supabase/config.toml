@@ -1,0 +1,2 @@
+[functions.wiven-webhook]
+verify_jwt = false

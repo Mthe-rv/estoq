@@ -1,0 +1,11 @@
+{
+  "name": "estoq-landing",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/generate-runtime-config.mjs .",
+    "check": "node --check script.js"
+  },
+  "dependencies": {}
+}

@@ -1,0 +1,11 @@
+{
+  "name": "estoq-app",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/generate-runtime-config.mjs .",
+    "check": "node --check assets/js/main.js && node --check assets/js/auth.js && node --check assets/js/router.js && node --check assets/js/scanner.js && node --check assets/js/runtimeConfig.js && node --check assets/js/views/authViews.js && node --check assets/js/views/productsView.js && node --check assets/js/views/saleView.js && node --check assets/js/views/inventoryView.js && node --check assets/js/views/subscriptionView.js && node --check assets/js/views/billingResultView.js && node --check assets/js/billingApi.js"
+  },
+  "dependencies": {}
+}
